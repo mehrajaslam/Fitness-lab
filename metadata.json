@@ -1,0 +1,6 @@
+{
+  "name": "TKD Power Lab",
+  "description": "Voice-coached strength and stretching trainer for taekwondo athletes with an animated anatomical demonstrator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
